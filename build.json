@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5-dev",
+  "versionCode": 8,
+  "versionName": "0.6-dev",
   "package": "dev.cjtrowbridge.stmpck.debug",
   "target": "android/arm64",
-  "bytes": 6992752,
-  "sha256": "cb6c043f08dbf06197ecc414baf75db40a72281a5d05a53dafce2ff90ac8b48c",
+  "bytes": 8008560,
+  "sha256": "da22ee8f4b7db8359c9f1467a5dc4153874bc6a3b11eadbe5277578df6baed89",
   "signer_sha256": "5d4e7dbc0119ceac7d5f5c098ab03f8d8989686dc96cf53d86b278a3a600390c",
-  "source_commit": "d22c289dd974b898eba222f956d4f6cf6ea5420d",
-  "build_report": "2026-12-03T22:44:02.379701+00:00",
+  "source_commit": "08f497ee7c00c6d01257ee88d61d5887bcd444f2",
+  "build_report": "2026-12-03T22:58:51.891854+00:00",
   "status": "development build; Android/Linux/WebAssembly canonical validation passed",
-  "device_verification": "Pixel 4a: 8x12 shore, trial save migration, turn countdown and SVG hearts verified in portrait and landscape"
+  "device_verification": "Pixel 4a upgrade, coastal camp migration, direct touch, blocked swipe and portrait/landscape framing verified"
 }
