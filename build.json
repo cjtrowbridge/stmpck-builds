@@ -1,13 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3-dev",
+  "versionCode": 5,
+  "versionName": "0.4-dev",
   "package": "dev.cjtrowbridge.stmpck.debug",
   "target": "android/arm64",
-  "bytes": 6730608,
-  "sha256": "b9c794251f6d8f6e0d8e093bc9a1affbac0454de35d1b0f2fa6e66ef9bef19e3",
+  "bytes": 6902640,
+  "sha256": "3e9e43751ebf6e8db49d40a9be404809dd9ef2088f911079e565e0283871e8a0",
   "signer_sha256": "5d4e7dbc0119ceac7d5f5c098ab03f8d8989686dc96cf53d86b278a3a600390c",
-  "source_commit": "a2a43a576121a11fb8e7c9e3d428227b2ab50cf6",
-  "build_report": "2026-11-16T22:30:00.695985+00:00",
+  "source_commit": "891025068a871181d45f485c0addd6d71a9c2a8e",
+  "build_report": "2026-12-03T22:13:36.383678+00:00",
   "status": "development build; Android/Linux/WebAssembly canonical validation passed",
-  "device_verification": "Pixel 4a: in-app version 2 to 3 update; saved game preserved; identical-APK check reports up to date"
+  "device_verification": "Pixel 4a: Robinson shore camp completed offline in landscape; offline cold resume and prior game saves verified"
 }
