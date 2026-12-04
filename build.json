@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6-dev",
+  "versionCode": 11,
+  "versionName": "0.7.1-dev",
   "package": "dev.cjtrowbridge.stmpck.debug",
   "target": "android/arm64",
-  "bytes": 8008560,
-  "sha256": "da22ee8f4b7db8359c9f1467a5dc4153874bc6a3b11eadbe5277578df6baed89",
+  "bytes": 7910256,
+  "sha256": "130f08dc102b3c71040686039f66f1a033643d03a90c8b9da9d4afbf2335d121",
   "signer_sha256": "5d4e7dbc0119ceac7d5f5c098ab03f8d8989686dc96cf53d86b278a3a600390c",
-  "source_commit": "08f497ee7c00c6d01257ee88d61d5887bcd444f2",
-  "build_report": "2026-12-03T22:58:51.891854+00:00",
+  "source_commit": "ac5361583fed0edeca90c962a5f5abb8f2117748",
+  "build_report": "2026-12-04T00:02:10.554078+00:00",
   "status": "development build; Android/Linux/WebAssembly canonical validation passed",
-  "device_verification": "Pixel 4a upgrade, coastal camp migration, direct touch, blocked swipe and portrait/landscape framing verified"
+  "device_verification": "Pixel 4a running version 10 offered version 11 on cold launch."
 }
